@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>炸金花 · 玩法与规则说明</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', 'Noto Serif SC', '宋体', serif;
+      background: #faf7f2;
+      color: #2d2a26;
+      line-height: 1.7;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    .page {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fffcf8;
+      border-radius: 24px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+      padding: 2.5rem 2rem 3rem;
+    }
+
+    @media (min-width: 640px) {
+      .page { padding: 3.5rem 3rem; }
+    }
+
+    /* hero */
+    .hero {
+      text-align: center;
+      padding: 2rem 0 2.5rem;
+      border-bottom: 1px solid #ece5db;
+    }
+
+    .hero h1 {
+      font-size: 2.6rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: #3b2e26;
+    }
+
+    .hero .sub {
+      font-size: 1.1rem;
+      color: #7c6f64;
+      margin-top: 0.6rem;
+      border-left: 4px solid #d6c9ba;
+      display: inline-block;
+      padding-left: 1rem;
+      line-height: 1.5;
+    }
+
+    /* 通用区块 */
+    section {
+      margin-top: 2.2rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: #3f322a;
+      margin-bottom: 1rem;
+      padding-bottom: 0.3rem;
+      border-bottom: 2px solid #e5d9cf;
+      display: inline-block;
+    }
+
+    p {
+      margin: 1rem 0;
+    }
+
+    /* 引用 / 提示框 */
+    .notice-box {
+      background: #f3ede6;
+      border-left: 6px solid #b7a48e;
+      padding: 1.2rem 1.5rem;
+      border-radius: 12px;
+      margin: 1.6rem 0;
+      font-size: 0.98rem;
+    }
+
+    .notice-box strong {
+      color: #4d3c30;
+    }
+
+    .faq-item {
+      margin: 1rem 0 1.4rem;
+      padding: 0.8rem 1.2rem;
+      background: #fbf8f4;
+      border-radius: 12px;
+      border: 1px solid #eee5db;
+    }
+
+    .faq-q {
+      font-weight: 600;
+      color: #3b2e26;
+      margin-bottom: 0.25rem;
+      font-size: 1.05rem;
+    }
+
+    .faq-a {
+      color: #5c4e42;
+      padding-left: 0.2rem;
+    }
+
+    .feature-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin-top: 1rem;
+    }
+
+    .feature-item {
+      flex: 1 1 200px;
+      background: #f8f3ec;
+      padding: 1.2rem 1rem;
+      border-radius: 16px;
+      border: 1px solid #e3d7cb;
+    }
+
+    .feature-item h3 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #3f322a;
+      margin-bottom: 0.4rem;
+    }
+
+    .feature-item p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #5c4e42;
+    }
+
+    .foot-links {
+      margin-top: 2.8rem;
+      padding-top: 1.8rem;
+      border-top: 1px solid #ece5db;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #6f6256;
+    }
+
+    .foot-links a {
+      color: #3b2e26;
+      text-decoration: none;
+      border-bottom: 1px solid #cbbdb1;
+      transition: border 0.2s;
+    }
+
+    .foot-links a:hover {
+      border-bottom-color: #3b2e26;
+    }
+
+    .inline-link a {
+      color: #4f3e32;
+      text-decoration: none;
+      border-bottom: 1px solid #cfbfb0;
+      font-weight: 500;
+    }
+
+    .inline-link a:hover {
+      border-bottom-color: #4f3e32;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #ece5db;
+      margin: 2rem 0 1.2rem;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- hero -->
+  <div class="hero">
+    <h1>炸金花</h1>
+    <div class="sub">民间经典 · 规则清晰 · 上手直觉</div>
+  </div>
+
+  <!-- 快速识别用途 -->
+  <section>
+    <h2>这个网站帮你做什么</h2>
+    <p>
+      当你听说「<a href="https://beta-zhajinhua.com" style="color:#3b2e26;text-decoration:none;border-bottom:1px solid #cbbdb1;">炸金花</a>」的时候，可能首先想知道：它到底怎么玩？牌型大小怎么比？和别的扑克游戏有什么不同？这个页面就是为了帮你快速搞明白这些事。
+    </p>
+    <p>
+      这里没有复杂的注册流程，也没有花哨的界面干扰——你看到的是一份整理好的规则说明、常见疑问的摘要，以及一个可以反复查阅的简明指南。无论你是第一次听说，还是想确认某个细节，都能直接找到答案。
+    </p>
+  </section>
+
+  <!-- 优势区：为什么选这种形式 -->
+  <section>
+    <h2>这份说明的特点</h2>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <h3>规则聚焦</h3>
+        <p>只讲牌型、比牌、流程这些核心内容，不掺杂无关信息。</p>
+      </div>
+      <div class="feature-item">
+        <h3>问答提炼</h3>
+        <p>把常见疑问整理成清晰的条目，省去自己翻找的时间。</p>
+      </div>
+      <div class="feature-item">
+        <h3>随时查阅</h3>
+        <p>页面结构稳定，适合用手机或电脑快速浏览，没有弹窗干扰。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 说明区：关于游戏本身 -->
+  <section>
+    <h2>游戏基础</h2>
+    <p>
+      炸金花使用一副扑克牌（去掉大小王），每人发三张，通过比牌型大小决定胜负。牌型从高到低依次为：豹子（三张相同）、同花顺、金花（同花但非顺）、顺子、对子、散牌。特殊情况下也有「235」能压豹子的约定，但不同地方规则可能略有差异。
+    </p>
+    <div class="notice-box">
+      <strong>💡 提示：</strong> 不同地区的玩家对「喜钱」「闷牌」等附加规则理解不同。建议开局前先和牌友统一口径，避免中途产生分歧。
+    </div>
+    <p>
+      游戏过程通常包括发牌、看牌、跟注、加注、比牌等环节。由于底注和加注方式可以由玩家自行约定，炸金花既适合轻松娱乐，也能打出紧张感。
+    </p>
+  </section>
+
+  <!-- FAQ 摘要 -->
+  <section>
+    <h2>常见问题摘要</h2>
+
+    <div class="faq-item">
+      <div class="faq-q">Q：豹子一定最大吗？</div>
+      <div class="faq-a">常规规则中豹子最大，但部分地区保留「235（不同花色）压豹子」的例外。如果不确定，建议比牌前先确认。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Q：同花顺和豹子谁大？</div>
+      <div class="faq-a">豹子大于同花顺。同花顺介于豹子和金花之间。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Q：对子的大小怎么比？</div>
+      <div class="faq-a">先比对子点数，对子大的赢；对子相同则比剩下那张牌，点数大的胜。如果三张都一样（极少见），则算平局或根据当地规则处理。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Q：网站上的规则和线下一样吗？</div>
+      <div class="faq-a">这个页面整理的是一般性规则，适用于大多数民间玩法。若你玩的版本有特殊约定，可以把它当作参考基准。</div>
+    </div>
+  </section>
+
+  <!-- 场景 / 适用 -->
+  <section>
+    <h2>适合谁看</h2>
+    <ul style="margin:0.8rem 0 0.2rem 1.4rem; color:#5c4e42;">
+      <li>想快速了解炸金花规则的新手</li>
+      <li>需要向朋友简单解释玩法的人</li>
+      <li>忘记某些牌型大小顺序，想快速确认的玩家</li>
+      <li>想找一份干净、无广告的规则说明页</li>
+    </ul>
+    <p style="margin-top:1.2rem;">
+      如果你需要的是一份可以直接发链接、打开即读的规则页，那么这里正好合适。
+    </p>
+  </section>
+
+  <!-- 底部链接 -->
+  <div class="foot-links">
+    <p>
+      返回规则页 · <a href="https://beta-zhajinhua.com">炸金花</a> · 内容仅供参考
+    </p>
+    <p style="margin-top:0.5rem; font-size:0.85rem; color:#9a8b7d;">
+      页面内容基于通用玩法整理，不同地区细节可能有出入。
+    </p>
+  </div>
+
+</div>
+</body>
+</html>
